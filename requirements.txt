@@ -1,0 +1,7 @@
+﻿streamlit
+moviepy
+whisper
+librosa
+transformers
+torch
+numpy
