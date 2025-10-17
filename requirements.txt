@@ -1,7 +1,7 @@
-﻿streamlit
-moviepy
-whisper
-librosa
-transformers
-torch
-numpy
+streamlit>=1.31
+moviepy>=1.0.3
+openai>=1.44.0
+openai-whisper>=20231117
+torch>=2.2
+numpy>=1.24
+ffmpeg-python>=0.2.0
